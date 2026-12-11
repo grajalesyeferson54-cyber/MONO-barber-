@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mono Barber - Ibagué</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#111;color:#fff;text-align:center}
+header{padding:60px 20px;background:#000;border-bottom:3px solid #d4af37}
+h1{font-size:48px;color:#d4af37} .sub{margin:10px 0 20px;color:#ccc}
+.btn{display:inline-block;background:#d4af37;color:#000;padding:14px 28px;border-radius:30px;font-weight:bold;text-decoration:none;margin:5px}
+section{padding:40px 20px;max-width:800px;margin:auto}
+.card{background:#1e1e1e;border:1px solid #333;border-radius:16px;padding:20px;margin:12px;text-align:left}
+.card b{color:#d4af37;font-size:20px} .price{float:right;color:#fff;font-size:20px}
+input,select{width:100%;padding:12px;margin:8px 0;border-radius:10px;border:none}
+footer{padding:20px;color:#999}
+</style></head>
+<body>
+<header><h1>MONO BARBER</h1><p class="sub">Estilo que se nota • Ibagué, Tolima</p>
+<a class="btn" href="https://wa.me/573203338825?text=Hola%20Mono%20Barber,%20quiero%20reservar">Reservar por WhatsApp</a></header>
+<section><h2 style="color:#d4af37;margin-bottom:20px">SERVICIOS</h2>
+<div class="card"><b>Corte Clásico</b><span class="price">$18.000</span><br><small>Corte limpio y definido, a tu estilo.</small></div>
+<div class="card"><b>Corte + Barba</b><span class="price">$28.000</span><br><small>Corte + perfilado y arreglo de barba.</small></div>
+<div class="card"><b>Diseño / Freestyle</b><span class="price">$30.000</span><br><small>Líneas, figuras y diseños personalizados.</small></div>
+<div class="card"><b>Tinte / Color</b><span class="price">$200.000</span><br><small>Color completo, decoloración y matizado.</small></div>
+</section>
+<section><h2 style="color:#d4af37">RESERVA</h2>
+<p>Lunes a Sábado 9am - 8pm • Domingo 10am - 2pm<br>WhatsApp: 320 333 8825 • Instagram: @yeferson__grajales</p><br>
+<form onsubmit="reservar(event)">
+<input id="nombre" placeholder="Tu nombre" required>
+<select id="servicio"><option>Corte Clásico - $18.000</option><option>Corte + Barba - $28.000</option><option>Diseño / Freestyle - $30.000</option><option>Tinte / Color - $200.000</option></select>
+<input id="fecha" type="date" required><input id="hora" type="time" required>
+<button class="btn" type="submit" style="border:none;cursor:pointer;width:100%">Reservar por WhatsApp</button>
+</form></section>
+<footer>© 2026 Mono Barber - Ibagué</footer>
+<script>function reservar(e){e.preventDefault();let n=document.getElementById('nombre').value;let s=document.getElementById('servicio').value;let f=document.getElementById('fecha').value;let h=document.getElementById('hora').value;let msg=`Hola Mono Barber, soy ${n}, quiero reservar ${s} el ${f} a las ${h}`;window.open('https://wa.me/573203338825?text='+encodeURIComponent(msg));}</script>
+</body></html>
